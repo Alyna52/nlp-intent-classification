@@ -2,7 +2,7 @@
 
 A multiclass text classification system that predicts the intent of a user sentence, deployed as a Streamlit web app.
 
-**Live App:** <will be added after deployment>
+**Live App:** <https://nlp-intent-classification-ev4uqhdvvsjxexsvfrkyzn.streamlit.app/>
 **Dataset:** SNIPS Intent Classification (7 classes) - <https://github.com/sonos/nlu-benchmark>
 
 ## Intent Classes
