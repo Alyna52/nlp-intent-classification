@@ -3,7 +3,7 @@
 A multiclass text classification system that predicts the intent of a user sentence, deployed as a Streamlit web app.
 
 **Live App:** <will be added after deployment>
-**Dataset:** SNIPS Intent Classification (7 classes) - <https://github.com/snipsco/nlu-benchmark/tree/master/2017-06-custom-intent-engines?utm_source=chatgpt.com>
+**Dataset:** SNIPS Intent Classification (7 classes) - <https://github.com/sonos/nlu-benchmark>
 
 ## Intent Classes
 AddToPlaylist, BookRestaurant, GetWeather, PlayMusic, RateBook, SearchCreativeWork, SearchScreeningEvent
